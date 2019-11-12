@@ -7,7 +7,7 @@
   - `SELECT`: 명령의 종류
   - `*`: 모든 열을 의미하는 메타문자.(애스터리스크라고 부름)
 - `FROM`은 '구'라고 불리며, 이 외에도 여러 가지가 있다.
-- 예를 들어 테이블 이름이 'simple21'이라 할 때 `SELECT * FROM simple21`은 데이터베이스에서 Hello World와 같다.
+- 예를 들어 테이블 이름이 'simple21'이라 할 때 `SELECT * FROM sample21`은 데이터베이스에서 Hello World와 같다.
 
 ### 예약어와 데이터베이스 객체명
 - `SELECT, *, FROM`과 같은 것을 **예약어** 라고 부른다.
